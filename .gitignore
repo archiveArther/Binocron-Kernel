@@ -1,0 +1,4 @@
+*.o
+binocron.elf
+*.iso
+iso/
