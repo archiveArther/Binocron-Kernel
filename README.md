@@ -1,5 +1,11 @@
 # Binocron Kernel
-Minimal monolithic x86 kernel. Build your own OS from this base.
 
-Build: make
-Run:   make run
+A monolithic 32-bit x86 kernel base.
+
+## Build
+
+Requires `gcc`, `ld`, `make`, and `qemu-system-i386`.
+
+```bash
+make
+make run
